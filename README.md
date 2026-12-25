@@ -8,7 +8,7 @@ Built for [SimilarJAV](https://www.similarjav.com/) — a free, ad-free, metadat
 
 When you view an actress profile on a supported site, this script adds a single non-intrusive button next to the performer's name:
 
-- **Smart direct jump**: On click, queries SimilarJAV's read-only search API (`https://www.similarjav.com/api/search`) and opens the matched actress page (`https://www.similarjav.com/actress/<slug>`) directly.
+- **Smart direct jump**: On click, queries SimilarJAV's read-only search API (`/api/search`) and opens the matched actress page (`/actress/<slug>`) directly.
 - **Handles name order & aliases**: Automatically retries English name order swaps (e.g., `Mikami Yua` ↔ `Yua Mikami`) and splits Japanese/alias names.
 - **Safe fallback**: If there is no exact match or the request times out, opens SimilarJAV search results (`/actresses?q=...`) so you can pick manually.
 - **Zero background requests**: Makes **no network requests on page load**—only sends the performer's name to SimilarJAV when you click the button. No tracking, no ads, no data collection.
@@ -28,7 +28,7 @@ When you view an actress profile on a supported site, this script adds a single 
    - [Tampermonkey](https://www.tampermonkey.net/) (Chrome, Edge, Firefox, Safari)
    - [Violentmonkey](https://violentmonkey.github.io/) (Chrome, Edge, Firefox)
 2. Install **`similarjav-quick-lookup.user.js`**:
-   - From **Sleazy Fork** (recommended for automatic updates), or
+   - From [Sleazy Fork](https://sleazyfork.org/en/scripts/612971-similarjav-quick-lookup) (recommended for automatic updates), or
    - Direct install from GitHub: [Install `similarjav-quick-lookup.user.js`](https://raw.githubusercontent.com/SimilarJAV/similarjav-userscript/main/similarjav-quick-lookup.user.js)
 
 ## Explore More on SimilarJAV
